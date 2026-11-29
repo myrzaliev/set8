@@ -11,7 +11,7 @@ def calculate_minutes(birth_date, today):
 
 
 def convert_minutes(minutes):
-    words = p.number_to_words(minutes, andword="")
+    words = p.number_to_words(minutes, andword="", comma="")
     return words.capitalize() + " minutes"
 
 
